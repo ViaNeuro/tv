@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Космо-рывок — аркадная игра</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Запускается прямо из IDEA</p>
+        <h1>Космо-рывок</h1>
+        <p class="intro">
+          Управляй неоновым кораблём, собирай энергокристаллы и уворачивайся
+          от астероидов. Чем дольше держишься, тем быстрее становится космос.
+        </p>
+      </section>
+
+      <section class="game-card" aria-label="Игровая область">
+        <div class="hud">
+          <div><span>Счёт</span><strong id="score">0</strong></div>
+          <div><span>Рекорд</span><strong id="bestScore">0</strong></div>
+          <div><span>Жизни</span><strong id="lives">3</strong></div>
+        </div>
+
+        <canvas id="game" width="900" height="560" aria-label="Космо-рывок"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="panel">
+            <h2 id="overlayTitle">Готов к старту?</h2>
+            <p id="overlayText">
+              Стрелки или WASD — движение. Собирай голубые кристаллы и избегай
+              красных астероидов.
+            </p>
+            <button id="startButton" type="button">Начать игру</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <article>
+          <h2>Управление</h2>
+          <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> или стрелки — лететь.</p>
+          <p><kbd>Space</kbd> — старт / рестарт.</p>
+        </article>
+        <article>
+          <h2>Цель</h2>
+          <p>Кристалл даёт 10 очков и ускоряет игру. Столкновение забирает жизнь.</p>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
